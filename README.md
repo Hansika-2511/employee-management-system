@@ -44,3 +44,18 @@ cd frontend && cp .env.example .env.local && npm install && npm run dev
 ```bash
 cd backend && npm test
 ```
+
+## API documentation
+
+| Format | Path |
+|--------|------|
+| Human-readable | [`docs/API.md`](./docs/API.md) |
+| OpenAPI 3.0 | [`docs/openapi.yaml`](./docs/openapi.yaml) |
+
+Base URL: `http://localhost:4000` · All routes under `/api`.
+
+Preview OpenAPI (optional):
+
+```bash
+npx @redocly/cli preview-docs docs/openapi.yaml
+```
